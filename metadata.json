@@ -1,0 +1,5 @@
+{
+  "name": "Social Cue Analyst",
+  "description": "An AI-powered tool that fuses audio and visual cues from video to analyze true emotional states and intent using Gemini 2.5/3.0.",
+  "requestFramePermissions": []
+}
